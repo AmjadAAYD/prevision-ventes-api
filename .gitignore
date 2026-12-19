@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Local runtime state & databases
+*.db
+*.sqlite
+*.sqlite3
+data/runtime/
+artifacts/
+logs/
+*.log
+.demo_pids.json
+
+# Generated bulky artifacts (keep docs deliverables tracked)
+tmp/
+.DS_Store
+Thumbs.db

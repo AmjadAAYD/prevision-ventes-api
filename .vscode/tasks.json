@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Initialiser la demo (.env + SQLite + modeles)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe scripts/init_demo.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Lancer demo complete (API + Streamlit)",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File scripts/start_demo.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "Arreter la demo",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File scripts/stop_demo.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "Executer pytest",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe -m pytest -v",
+      "problemMatcher": []
+    },
+    {
+      "label": "Executer benchmark latence",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe scripts/benchmark.py",
+      "problemMatcher": []
+    }
+  ]
+}
