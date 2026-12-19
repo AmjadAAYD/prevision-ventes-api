@@ -1,0 +1,1 @@
+"""PrevVentes FastAPI app package."""
