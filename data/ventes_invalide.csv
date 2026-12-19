@@ -1,0 +1,13 @@
+date,produit,nom_produit,categorie,quantite,prix,magasin,promotion
+2024-12-01,PRD-001,Huile d'olive bio 1L,Alimentation,54,91.35,Magasin-Centre,0
+2026-13-45,PRD-002,Cafe arabica moulu 250g,Alimentation,79,48.37,Magasin-Centre,0
+2024-12-01,PRD-003,Pack eau minerale 6x1.5L,Boissons,-8,26.04,Magasin-Centre,0
+2024-12-01,PRD-004,Jus d'orange presse 1L,Boissons,51,abc,Magasin-Centre,0
+2024-12-01,,Lessive liquide 3L,Entretien,41,74.63,Magasin-Centre,0
+2024-12-01,PRD-006,Gel douche agrumes 500ml,Hygiene,36,-15.5,Magasin-Centre,0
+2024-12-01,PRD-001,Huile d'olive bio 1L,Alimentation,54,91.35,Magasin-Centre,0
+,PRD-002,Cafe arabica moulu 250g,Alimentation,62,48.49,Magasin-Nord,0
+2024-12-01,PRD-003,Pack eau minerale 6x1.5L,Boissons,72,27.67,Magasin-Nord,0
+2024-12-01,PRD-004,Jus d'orange presse 1L,Boissons,46,22.43,Magasin-Nord,0
+2024-12-01,PRD-005,Lessive liquide 3L,Entretien,23,73.96,Magasin-Nord,0
+2024-12-01,PRD-006,Gel douche agrumes 500ml,Hygiene,38,39.39,Magasin-Nord,0

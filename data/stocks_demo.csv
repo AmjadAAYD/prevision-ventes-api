@@ -1,0 +1,19 @@
+produit,nom_produit,magasin,stock_actuel,delai_reappro_jours
+PRD-001,Huile d'olive bio 1L,Magasin-Centre,194,5
+PRD-001,Huile d'olive bio 1L,Magasin-Nord,246,5
+PRD-001,Huile d'olive bio 1L,Magasin-Sud,277,5
+PRD-002,Cafe arabica moulu 250g,Magasin-Centre,865,5
+PRD-002,Cafe arabica moulu 250g,Magasin-Nord,1342,5
+PRD-002,Cafe arabica moulu 250g,Magasin-Sud,1221,5
+PRD-003,Pack eau minerale 6x1.5L,Magasin-Centre,278,5
+PRD-003,Pack eau minerale 6x1.5L,Magasin-Nord,916,5
+PRD-003,Pack eau minerale 6x1.5L,Magasin-Sud,1633,5
+PRD-004,Jus d'orange presse 1L,Magasin-Centre,301,5
+PRD-004,Jus d'orange presse 1L,Magasin-Nord,763,5
+PRD-004,Jus d'orange presse 1L,Magasin-Sud,1265,5
+PRD-005,Lessive liquide 3L,Magasin-Centre,220,7
+PRD-005,Lessive liquide 3L,Magasin-Nord,461,7
+PRD-005,Lessive liquide 3L,Magasin-Sud,577,7
+PRD-006,Gel douche agrumes 500ml,Magasin-Centre,275,7
+PRD-006,Gel douche agrumes 500ml,Magasin-Nord,516,7
+PRD-006,Gel douche agrumes 500ml,Magasin-Sud,711,7
