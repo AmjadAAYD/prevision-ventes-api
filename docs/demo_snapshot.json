@@ -1,0 +1,2109 @@
+{
+  "sales_report": {
+    "kpis": {
+      "total_lignes": 13140,
+      "total_quantite": 680829,
+      "total_ca_mad": 28513153.05,
+      "prix_moyen_pondere_mad": 41.88,
+      "nb_produits": 6,
+      "nb_magasins": 3,
+      "date_min": "2024-12-01",
+      "date_max": "2026-11-30"
+    },
+    "par_mois": [
+      {
+        "mois": "2024-12",
+        "quantite": 23206,
+        "ca_mad": 1070983.66
+      },
+      {
+        "mois": "2025-01",
+        "quantite": 25742,
+        "ca_mad": 1163187.35
+      },
+      {
+        "mois": "2025-02",
+        "quantite": 21770,
+        "ca_mad": 1004348.73
+      },
+      {
+        "mois": "2025-03",
+        "quantite": 27655,
+        "ca_mad": 1206843.21
+      },
+      {
+        "mois": "2025-04",
+        "quantite": 27177,
+        "ca_mad": 1143636.55
+      },
+      {
+        "mois": "2025-05",
+        "quantite": 28927,
+        "ca_mad": 1187626.64
+      },
+      {
+        "mois": "2025-06",
+        "quantite": 29340,
+        "ca_mad": 1159811.01
+      },
+      {
+        "mois": "2025-07",
+        "quantite": 33157,
+        "ca_mad": 1254995.35
+      },
+      {
+        "mois": "2025-08",
+        "quantite": 30237,
+        "ca_mad": 1201913.75
+      },
+      {
+        "mois": "2025-09",
+        "quantite": 27137,
+        "ca_mad": 1099888.1
+      },
+      {
+        "mois": "2025-10",
+        "quantite": 29693,
+        "ca_mad": 1219057.29
+      },
+      {
+        "mois": "2025-11",
+        "quantite": 26280,
+        "ca_mad": 1141056.44
+      },
+      {
+        "mois": "2025-12",
+        "quantite": 24475,
+        "ca_mad": 1125031.65
+      },
+      {
+        "mois": "2026-01",
+        "quantite": 27599,
+        "ca_mad": 1240499.6
+      },
+      {
+        "mois": "2026-02",
+        "quantite": 23074,
+        "ca_mad": 1063250.56
+      },
+      {
+        "mois": "2026-03",
+        "quantite": 27321,
+        "ca_mad": 1222259.34
+      },
+      {
+        "mois": "2026-04",
+        "quantite": 29761,
+        "ca_mad": 1235138.98
+      },
+      {
+        "mois": "2026-05",
+        "quantite": 32362,
+        "ca_mad": 1306311.93
+      },
+      {
+        "mois": "2026-06",
+        "quantite": 30444,
+        "ca_mad": 1204318.98
+      },
+      {
+        "mois": "2026-07",
+        "quantite": 34786,
+        "ca_mad": 1327709.69
+      },
+      {
+        "mois": "2026-08",
+        "quantite": 33303,
+        "ca_mad": 1298133.63
+      },
+      {
+        "mois": "2026-09",
+        "quantite": 29002,
+        "ca_mad": 1164981.97
+      },
+      {
+        "mois": "2026-10",
+        "quantite": 31930,
+        "ca_mad": 1297179.18
+      },
+      {
+        "mois": "2026-11",
+        "quantite": 26451,
+        "ca_mad": 1174989.46
+      }
+    ],
+    "par_produit": [
+      {
+        "code": "PRD-001",
+        "nom": "Huile d'olive bio 1L",
+        "categorie": "Alimentation",
+        "quantite": 78775,
+        "ca_mad": 7131394.05
+      },
+      {
+        "code": "PRD-002",
+        "nom": "Cafe arabica moulu 250g",
+        "categorie": "Alimentation",
+        "quantite": 121115,
+        "ca_mad": 5725001.11
+      },
+      {
+        "code": "PRD-003",
+        "nom": "Pack eau minerale 6x1.5L",
+        "categorie": "Boissons",
+        "quantite": 204275,
+        "ca_mad": 5433895.38
+      },
+      {
+        "code": "PRD-005",
+        "nom": "Lessive liquide 3L",
+        "categorie": "Entretien",
+        "quantite": 52803,
+        "ca_mad": 3843791.62
+      },
+      {
+        "code": "PRD-006",
+        "nom": "Gel douche agrumes 500ml",
+        "categorie": "Hygiene",
+        "quantite": 91472,
+        "ca_mad": 3510122.61
+      },
+      {
+        "code": "PRD-004",
+        "nom": "Jus d'orange presse 1L",
+        "categorie": "Boissons",
+        "quantite": 132389,
+        "ca_mad": 2868948.28
+      }
+    ],
+    "par_magasin": [
+      {
+        "magasin": "Magasin-Centre",
+        "quantite": 270005,
+        "ca_mad": 11407623.59
+      },
+      {
+        "magasin": "Magasin-Nord",
+        "quantite": 236700,
+        "ca_mad": 9814099.92
+      },
+      {
+        "magasin": "Magasin-Sud",
+        "quantite": 174124,
+        "ca_mad": 7291429.54
+      }
+    ],
+    "par_categorie": [
+      {
+        "categorie": "Alimentation",
+        "quantite": 199890,
+        "ca_mad": 12856395.16
+      },
+      {
+        "categorie": "Boissons",
+        "quantite": 336664,
+        "ca_mad": 8302843.66
+      },
+      {
+        "categorie": "Entretien",
+        "quantite": 52803,
+        "ca_mad": 3843791.62
+      },
+      {
+        "categorie": "Hygiene",
+        "quantite": 91472,
+        "ca_mad": 3510122.61
+      }
+    ]
+  },
+  "sample_forecast_prd001": {
+    "id": "02b8e8ea-e09c-4e7f-8656-0fe6b624e564",
+    "product_code": "PRD-001",
+    "store_name": "Magasin-Centre",
+    "model_name": "hist_gb",
+    "model_label": "HistGradientBoosting Regressor",
+    "horizon_days": 30,
+    "scenario": "central",
+    "promo_multiplier": 1.0,
+    "planned_promo": false,
+    "history_days": 730,
+    "predicted_total_qty": 1423.83,
+    "predicted_total_revenue_mad": 130825.11,
+    "avg_daily_qty": 47.46,
+    "points": [
+      {
+        "date": "2026-12-01",
+        "quantite_prevue": 46.38,
+        "chiffre_affaires_prevu": 4261.87,
+        "prix_reference": 91.88,
+        "lower_80": 36.85,
+        "upper_80": 56.35,
+        "lower_95": 28.88,
+        "upper_95": 64.14
+      },
+      {
+        "date": "2026-12-02",
+        "quantite_prevue": 46.49,
+        "chiffre_affaires_prevu": 4271.41,
+        "prix_reference": 91.88,
+        "lower_80": 35.76,
+        "upper_80": 57.69,
+        "lower_95": 26.8,
+        "upper_95": 66.46
+      },
+      {
+        "date": "2026-12-03",
+        "quantite_prevue": 47.29,
+        "chiffre_affaires_prevu": 4345.1,
+        "prix_reference": 91.88,
+        "lower_80": 35.86,
+        "upper_80": 59.22,
+        "lower_95": 26.32,
+        "upper_95": 68.56
+      },
+      {
+        "date": "2026-12-04",
+        "quantite_prevue": 54.24,
+        "chiffre_affaires_prevu": 4983.94,
+        "prix_reference": 91.88,
+        "lower_80": 42.32,
+        "upper_80": 66.69,
+        "lower_95": 32.37,
+        "upper_95": 76.43
+      },
+      {
+        "date": "2026-12-05",
+        "quantite_prevue": 54.72,
+        "chiffre_affaires_prevu": 5027.49,
+        "prix_reference": 91.88,
+        "lower_80": 42.41,
+        "upper_80": 67.57,
+        "lower_95": 32.14,
+        "upper_95": 77.62
+      },
+      {
+        "date": "2026-12-06",
+        "quantite_prevue": 52.67,
+        "chiffre_affaires_prevu": 4839.39,
+        "prix_reference": 91.88,
+        "lower_80": 40.05,
+        "upper_80": 65.85,
+        "lower_95": 29.52,
+        "upper_95": 76.16
+      },
+      {
+        "date": "2026-12-07",
+        "quantite_prevue": 37.66,
+        "chiffre_affaires_prevu": 3460.07,
+        "prix_reference": 91.88,
+        "lower_80": 24.78,
+        "upper_80": 51.11,
+        "lower_95": 14.02,
+        "upper_95": 61.64
+      },
+      {
+        "date": "2026-12-08",
+        "quantite_prevue": 41.1,
+        "chiffre_affaires_prevu": 3776.33,
+        "prix_reference": 91.88,
+        "lower_80": 27.99,
+        "upper_80": 54.79,
+        "lower_95": 17.04,
+        "upper_95": 65.51
+      },
+      {
+        "date": "2026-12-09",
+        "quantite_prevue": 42.71,
+        "chiffre_affaires_prevu": 3924.06,
+        "prix_reference": 91.88,
+        "lower_80": 29.4,
+        "upper_80": 56.61,
+        "lower_95": 18.28,
+        "upper_95": 67.49
+      },
+      {
+        "date": "2026-12-10",
+        "quantite_prevue": 44.51,
+        "chiffre_affaires_prevu": 4089.61,
+        "prix_reference": 91.88,
+        "lower_80": 31.02,
+        "upper_80": 58.6,
+        "lower_95": 19.75,
+        "upper_95": 69.63
+      },
+      {
+        "date": "2026-12-11",
+        "quantite_prevue": 52.45,
+        "chiffre_affaires_prevu": 4819.35,
+        "prix_reference": 91.88,
+        "lower_80": 38.8,
+        "upper_80": 66.72,
+        "lower_95": 27.39,
+        "upper_95": 77.88
+      },
+      {
+        "date": "2026-12-12",
+        "quantite_prevue": 55.46,
+        "chiffre_affaires_prevu": 5096.0,
+        "prix_reference": 91.88,
+        "lower_80": 41.66,
+        "upper_80": 69.88,
+        "lower_95": 30.13,
+        "upper_95": 81.17
+      },
+      {
+        "date": "2026-12-13",
+        "quantite_prevue": 52.11,
+        "chiffre_affaires_prevu": 4788.3,
+        "prix_reference": 91.88,
+        "lower_80": 38.17,
+        "upper_80": 66.68,
+        "lower_95": 26.53,
+        "upper_95": 78.07
+      },
+      {
+        "date": "2026-12-14",
+        "quantite_prevue": 38.25,
+        "chiffre_affaires_prevu": 3514.61,
+        "prix_reference": 91.88,
+        "lower_80": 24.18,
+        "upper_80": 52.95,
+        "lower_95": 12.43,
+        "upper_95": 64.45
+      },
+      {
+        "date": "2026-12-15",
+        "quantite_prevue": 41.08,
+        "chiffre_affaires_prevu": 3774.62,
+        "prix_reference": 91.88,
+        "lower_80": 26.89,
+        "upper_80": 55.9,
+        "lower_95": 15.04,
+        "upper_95": 67.5
+      },
+      {
+        "date": "2026-12-16",
+        "quantite_prevue": 43.27,
+        "chiffre_affaires_prevu": 3975.65,
+        "prix_reference": 91.88,
+        "lower_80": 28.97,
+        "upper_80": 58.21,
+        "lower_95": 17.03,
+        "upper_95": 69.89
+      },
+      {
+        "date": "2026-12-17",
+        "quantite_prevue": 43.26,
+        "chiffre_affaires_prevu": 3975.16,
+        "prix_reference": 91.88,
+        "lower_80": 28.86,
+        "upper_80": 58.31,
+        "lower_95": 16.83,
+        "upper_95": 70.08
+      },
+      {
+        "date": "2026-12-18",
+        "quantite_prevue": 51.76,
+        "chiffre_affaires_prevu": 4755.57,
+        "prix_reference": 91.88,
+        "lower_80": 37.26,
+        "upper_80": 66.9,
+        "lower_95": 25.14,
+        "upper_95": 78.76
+      },
+      {
+        "date": "2026-12-19",
+        "quantite_prevue": 56.53,
+        "chiffre_affaires_prevu": 5194.51,
+        "prix_reference": 91.88,
+        "lower_80": 41.94,
+        "upper_80": 71.78,
+        "lower_95": 29.75,
+        "upper_95": 83.71
+      },
+      {
+        "date": "2026-12-20",
+        "quantite_prevue": 52.1,
+        "chiffre_affaires_prevu": 4787.05,
+        "prix_reference": 91.88,
+        "lower_80": 37.42,
+        "upper_80": 67.44,
+        "lower_95": 25.15,
+        "upper_95": 79.44
+      },
+      {
+        "date": "2026-12-21",
+        "quantite_prevue": 38.19,
+        "chiffre_affaires_prevu": 3509.0,
+        "prix_reference": 91.88,
+        "lower_80": 23.42,
+        "upper_80": 53.61,
+        "lower_95": 11.09,
+        "upper_95": 65.68
+      },
+      {
+        "date": "2026-12-22",
+        "quantite_prevue": 40.88,
+        "chiffre_affaires_prevu": 3756.05,
+        "prix_reference": 91.88,
+        "lower_80": 26.03,
+        "upper_80": 56.39,
+        "lower_95": 13.63,
+        "upper_95": 68.52
+      },
+      {
+        "date": "2026-12-23",
+        "quantite_prevue": 42.81,
+        "chiffre_affaires_prevu": 3933.09,
+        "prix_reference": 91.88,
+        "lower_80": 27.88,
+        "upper_80": 58.39,
+        "lower_95": 15.42,
+        "upper_95": 70.59
+      },
+      {
+        "date": "2026-12-24",
+        "quantite_prevue": 43.78,
+        "chiffre_affaires_prevu": 4022.32,
+        "prix_reference": 91.88,
+        "lower_80": 28.78,
+        "upper_80": 59.44,
+        "lower_95": 16.26,
+        "upper_95": 71.7
+      },
+      {
+        "date": "2026-12-25",
+        "quantite_prevue": 54.72,
+        "chiffre_affaires_prevu": 5027.82,
+        "prix_reference": 91.88,
+        "lower_80": 39.65,
+        "upper_80": 70.46,
+        "lower_95": 27.07,
+        "upper_95": 82.77
+      },
+      {
+        "date": "2026-12-26",
+        "quantite_prevue": 57.02,
+        "chiffre_affaires_prevu": 5239.21,
+        "prix_reference": 91.88,
+        "lower_80": 41.89,
+        "upper_80": 72.83,
+        "lower_95": 29.25,
+        "upper_95": 85.2
+      },
+      {
+        "date": "2026-12-27",
+        "quantite_prevue": 58.41,
+        "chiffre_affaires_prevu": 5366.73,
+        "prix_reference": 91.88,
+        "lower_80": 43.21,
+        "upper_80": 74.28,
+        "lower_95": 30.52,
+        "upper_95": 86.7
+      },
+      {
+        "date": "2026-12-28",
+        "quantite_prevue": 41.96,
+        "chiffre_affaires_prevu": 3855.54,
+        "prix_reference": 91.88,
+        "lower_80": 26.7,
+        "upper_80": 57.9,
+        "lower_95": 13.96,
+        "upper_95": 70.37
+      },
+      {
+        "date": "2026-12-29",
+        "quantite_prevue": 44.54,
+        "chiffre_affaires_prevu": 4092.63,
+        "prix_reference": 91.88,
+        "lower_80": 29.22,
+        "upper_80": 60.54,
+        "lower_95": 16.43,
+        "upper_95": 73.07
+      },
+      {
+        "date": "2026-12-30",
+        "quantite_prevue": 47.48,
+        "chiffre_affaires_prevu": 4362.63,
+        "prix_reference": 91.88,
+        "lower_80": 32.1,
+        "upper_80": 63.54,
+        "lower_95": 19.26,
+        "upper_95": 76.11
+      }
+    ],
+    "recent_history": [
+      {
+        "date": "2026-10-02",
+        "quantite": 40,
+        "chiffre_affaires": 3650.0,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-03",
+        "quantite": 45,
+        "chiffre_affaires": 4188.15,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-04",
+        "quantite": 36,
+        "chiffre_affaires": 3338.28,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-05",
+        "quantite": 37,
+        "chiffre_affaires": 3384.76,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-06",
+        "quantite": 31,
+        "chiffre_affaires": 2948.41,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-07",
+        "quantite": 37,
+        "chiffre_affaires": 3444.7,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-08",
+        "quantite": 33,
+        "chiffre_affaires": 3075.93,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-09",
+        "quantite": 59,
+        "chiffre_affaires": 5425.64,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-10",
+        "quantite": 56,
+        "chiffre_affaires": 5247.2,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-11",
+        "quantite": 57,
+        "chiffre_affaires": 5323.8,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-12",
+        "quantite": 35,
+        "chiffre_affaires": 3227.0,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-13",
+        "quantite": 36,
+        "chiffre_affaires": 3251.52,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-14",
+        "quantite": 33,
+        "chiffre_affaires": 2987.82,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-15",
+        "quantite": 42,
+        "chiffre_affaires": 3867.78,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-16",
+        "quantite": 37,
+        "chiffre_affaires": 3305.58,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-17",
+        "quantite": 48,
+        "chiffre_affaires": 4398.72,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-18",
+        "quantite": 51,
+        "chiffre_affaires": 4657.32,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-19",
+        "quantite": 40,
+        "chiffre_affaires": 3712.0,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-20",
+        "quantite": 48,
+        "chiffre_affaires": 4441.44,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-21",
+        "quantite": 32,
+        "chiffre_affaires": 3022.72,
+        "promotion": 0
+      },
+      {
+        "date": "2026-10-22",
+        "quantite": 56,
+        "chiffre_affaires": 4591.44,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-23",
+        "quantite": 68,
+        "chiffre_affaires": 5573.28,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-24",
+        "quantite": 63,
+        "chiffre_affaires": 5116.23,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-25",
+        "quantite": 75,
+        "chiffre_affaires": 6351.0,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-26",
+        "quantite": 56,
+        "chiffre_affaires": 4588.08,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-27",
+        "quantite": 43,
+        "chiffre_affaires": 3559.11,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-28",
+        "quantite": 59,
+        "chiffre_affaires": 4897.0,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-29",
+        "quantite": 72,
+        "chiffre_affaires": 6019.92,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-30",
+        "quantite": 69,
+        "chiffre_affaires": 5628.33,
+        "promotion": 1
+      },
+      {
+        "date": "2026-10-31",
+        "quantite": 90,
+        "chiffre_affaires": 7408.8,
+        "promotion": 1
+      },
+      {
+        "date": "2026-11-01",
+        "quantite": 68,
+        "chiffre_affaires": 6281.16,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-02",
+        "quantite": 57,
+        "chiffre_affaires": 5338.62,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-03",
+        "quantite": 48,
+        "chiffre_affaires": 4526.4,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-04",
+        "quantite": 46,
+        "chiffre_affaires": 4216.36,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-05",
+        "quantite": 41,
+        "chiffre_affaires": 3733.46,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-06",
+        "quantite": 55,
+        "chiffre_affaires": 5086.4,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-07",
+        "quantite": 50,
+        "chiffre_affaires": 4558.0,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-08",
+        "quantite": 43,
+        "chiffre_affaires": 4038.56,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-09",
+        "quantite": 34,
+        "chiffre_affaires": 3125.28,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-10",
+        "quantite": 40,
+        "chiffre_affaires": 3701.2,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-11",
+        "quantite": 51,
+        "chiffre_affaires": 4706.28,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-12",
+        "quantite": 50,
+        "chiffre_affaires": 4515.5,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-13",
+        "quantite": 52,
+        "chiffre_affaires": 4695.08,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-14",
+        "quantite": 65,
+        "chiffre_affaires": 6068.4,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-15",
+        "quantite": 48,
+        "chiffre_affaires": 4392.0,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-16",
+        "quantite": 36,
+        "chiffre_affaires": 3290.4,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-17",
+        "quantite": 51,
+        "chiffre_affaires": 4668.03,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-18",
+        "quantite": 44,
+        "chiffre_affaires": 3887.4,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-19",
+        "quantite": 39,
+        "chiffre_affaires": 3621.15,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-20",
+        "quantite": 54,
+        "chiffre_affaires": 5049.54,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-21",
+        "quantite": 55,
+        "chiffre_affaires": 5013.25,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-22",
+        "quantite": 52,
+        "chiffre_affaires": 4837.04,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-23",
+        "quantite": 37,
+        "chiffre_affaires": 3404.37,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-24",
+        "quantite": 50,
+        "chiffre_affaires": 4490.5,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-25",
+        "quantite": 41,
+        "chiffre_affaires": 3778.56,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-26",
+        "quantite": 45,
+        "chiffre_affaires": 4260.15,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-27",
+        "quantite": 68,
+        "chiffre_affaires": 6307.68,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-28",
+        "quantite": 47,
+        "chiffre_affaires": 4326.82,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-29",
+        "quantite": 64,
+        "chiffre_affaires": 5904.0,
+        "promotion": 0
+      },
+      {
+        "date": "2026-11-30",
+        "quantite": 42,
+        "chiffre_affaires": 3789.24,
+        "promotion": 0
+      }
+    ],
+    "warnings": [
+      "Prevision indicative basee sur les tendances historiques. Les intervalles 80% et 95% ne constituent pas une garantie."
+    ],
+    "created_at": "2026-12-19T11:34:39.319449+00:00"
+  },
+  "sample_scenarios_prd001": {
+    "product_code": "PRD-001",
+    "store_name": "Magasin-Centre",
+    "model_name": "hist_gb",
+    "planned_promo": false,
+    "comparaison": [
+      {
+        "horizon_jours": 7,
+        "conservateur_quantite": 305.51,
+        "conservateur_ca_mad": 28070.33,
+        "central_quantite": 339.45,
+        "central_ca_mad": 31189.27,
+        "optimiste_quantite": 380.18,
+        "optimiste_ca_mad": 34931.98
+      },
+      {
+        "horizon_jours": 14,
+        "conservateur_quantite": 599.46,
+        "conservateur_ca_mad": 55077.75,
+        "central_quantite": 666.04,
+        "central_ca_mad": 61197.53,
+        "optimiste_quantite": 745.97,
+        "optimiste_ca_mad": 68541.24
+      },
+      {
+        "horizon_jours": 30,
+        "conservateur_quantite": 1281.48,
+        "conservateur_ca_mad": 117742.57,
+        "central_quantite": 1423.83,
+        "central_ca_mad": 130825.11,
+        "optimiste_quantite": 1594.7,
+        "optimiste_ca_mad": 146524.13
+      }
+    ],
+    "series": {
+      "conservateur": [
+        {
+          "date": "2026-12-01",
+          "quantite_prevue": 41.75,
+          "chiffre_affaires_prevu": 3835.68,
+          "prix_reference": 91.88,
+          "lower_80": 32.21,
+          "upper_80": 51.71,
+          "lower_95": 24.24,
+          "upper_95": 59.51
+        },
+        {
+          "date": "2026-12-02",
+          "quantite_prevue": 41.84,
+          "chiffre_affaires_prevu": 3844.27,
+          "prix_reference": 91.88,
+          "lower_80": 31.11,
+          "upper_80": 53.05,
+          "lower_95": 22.15,
+          "upper_95": 61.81
+        },
+        {
+          "date": "2026-12-03",
+          "quantite_prevue": 42.56,
+          "chiffre_affaires_prevu": 3910.59,
+          "prix_reference": 91.88,
+          "lower_80": 31.14,
+          "upper_80": 54.49,
+          "lower_95": 21.59,
+          "upper_95": 63.83
+        },
+        {
+          "date": "2026-12-04",
+          "quantite_prevue": 48.82,
+          "chiffre_affaires_prevu": 4485.54,
+          "prix_reference": 91.88,
+          "lower_80": 36.9,
+          "upper_80": 61.27,
+          "lower_95": 26.94,
+          "upper_95": 71.01
+        },
+        {
+          "date": "2026-12-05",
+          "quantite_prevue": 49.25,
+          "chiffre_affaires_prevu": 4524.74,
+          "prix_reference": 91.88,
+          "lower_80": 36.94,
+          "upper_80": 62.1,
+          "lower_95": 26.67,
+          "upper_95": 72.15
+        },
+        {
+          "date": "2026-12-06",
+          "quantite_prevue": 47.4,
+          "chiffre_affaires_prevu": 4355.45,
+          "prix_reference": 91.88,
+          "lower_80": 34.79,
+          "upper_80": 60.58,
+          "lower_95": 24.25,
+          "upper_95": 70.89
+        },
+        {
+          "date": "2026-12-07",
+          "quantite_prevue": 33.89,
+          "chiffre_affaires_prevu": 3114.06,
+          "prix_reference": 91.88,
+          "lower_80": 21.01,
+          "upper_80": 47.35,
+          "lower_95": 10.25,
+          "upper_95": 57.87
+        },
+        {
+          "date": "2026-12-08",
+          "quantite_prevue": 36.99,
+          "chiffre_affaires_prevu": 3398.69,
+          "prix_reference": 91.88,
+          "lower_80": 23.88,
+          "upper_80": 50.68,
+          "lower_95": 12.93,
+          "upper_95": 61.4
+        },
+        {
+          "date": "2026-12-09",
+          "quantite_prevue": 38.44,
+          "chiffre_affaires_prevu": 3531.65,
+          "prix_reference": 91.88,
+          "lower_80": 25.13,
+          "upper_80": 52.34,
+          "lower_95": 14.01,
+          "upper_95": 63.22
+        },
+        {
+          "date": "2026-12-10",
+          "quantite_prevue": 40.06,
+          "chiffre_affaires_prevu": 3680.65,
+          "prix_reference": 91.88,
+          "lower_80": 26.57,
+          "upper_80": 54.15,
+          "lower_95": 15.3,
+          "upper_95": 65.18
+        },
+        {
+          "date": "2026-12-11",
+          "quantite_prevue": 47.21,
+          "chiffre_affaires_prevu": 4337.41,
+          "prix_reference": 91.88,
+          "lower_80": 33.55,
+          "upper_80": 61.47,
+          "lower_95": 22.15,
+          "upper_95": 72.63
+        },
+        {
+          "date": "2026-12-12",
+          "quantite_prevue": 49.92,
+          "chiffre_affaires_prevu": 4586.4,
+          "prix_reference": 91.88,
+          "lower_80": 36.11,
+          "upper_80": 64.34,
+          "lower_95": 24.58,
+          "upper_95": 75.62
+        },
+        {
+          "date": "2026-12-13",
+          "quantite_prevue": 46.9,
+          "chiffre_affaires_prevu": 4309.47,
+          "prix_reference": 91.88,
+          "lower_80": 32.96,
+          "upper_80": 61.47,
+          "lower_95": 21.31,
+          "upper_95": 72.86
+        },
+        {
+          "date": "2026-12-14",
+          "quantite_prevue": 34.43,
+          "chiffre_affaires_prevu": 3163.15,
+          "prix_reference": 91.88,
+          "lower_80": 20.36,
+          "upper_80": 49.12,
+          "lower_95": 8.61,
+          "upper_95": 60.62
+        },
+        {
+          "date": "2026-12-15",
+          "quantite_prevue": 36.97,
+          "chiffre_affaires_prevu": 3397.15,
+          "prix_reference": 91.88,
+          "lower_80": 22.78,
+          "upper_80": 51.79,
+          "lower_95": 10.93,
+          "upper_95": 63.39
+        },
+        {
+          "date": "2026-12-16",
+          "quantite_prevue": 38.94,
+          "chiffre_affaires_prevu": 3578.08,
+          "prix_reference": 91.88,
+          "lower_80": 24.64,
+          "upper_80": 53.88,
+          "lower_95": 12.7,
+          "upper_95": 65.56
+        },
+        {
+          "date": "2026-12-17",
+          "quantite_prevue": 38.94,
+          "chiffre_affaires_prevu": 3577.64,
+          "prix_reference": 91.88,
+          "lower_80": 24.53,
+          "upper_80": 53.98,
+          "lower_95": 12.5,
+          "upper_95": 65.75
+        },
+        {
+          "date": "2026-12-18",
+          "quantite_prevue": 46.58,
+          "chiffre_affaires_prevu": 4280.01,
+          "prix_reference": 91.88,
+          "lower_80": 32.08,
+          "upper_80": 61.73,
+          "lower_95": 19.97,
+          "upper_95": 73.58
+        },
+        {
+          "date": "2026-12-19",
+          "quantite_prevue": 50.88,
+          "chiffre_affaires_prevu": 4675.06,
+          "prix_reference": 91.88,
+          "lower_80": 36.29,
+          "upper_80": 66.13,
+          "lower_95": 24.1,
+          "upper_95": 78.05
+        },
+        {
+          "date": "2026-12-20",
+          "quantite_prevue": 46.89,
+          "chiffre_affaires_prevu": 4308.35,
+          "prix_reference": 91.88,
+          "lower_80": 32.21,
+          "upper_80": 62.23,
+          "lower_95": 19.95,
+          "upper_95": 74.23
+        },
+        {
+          "date": "2026-12-21",
+          "quantite_prevue": 34.37,
+          "chiffre_affaires_prevu": 3158.1,
+          "prix_reference": 91.88,
+          "lower_80": 19.6,
+          "upper_80": 49.79,
+          "lower_95": 7.27,
+          "upper_95": 61.86
+        },
+        {
+          "date": "2026-12-22",
+          "quantite_prevue": 36.79,
+          "chiffre_affaires_prevu": 3380.45,
+          "prix_reference": 91.88,
+          "lower_80": 21.94,
+          "upper_80": 52.3,
+          "lower_95": 9.55,
+          "upper_95": 64.43
+        },
+        {
+          "date": "2026-12-23",
+          "quantite_prevue": 38.53,
+          "chiffre_affaires_prevu": 3539.78,
+          "prix_reference": 91.88,
+          "lower_80": 23.6,
+          "upper_80": 54.11,
+          "lower_95": 11.14,
+          "upper_95": 66.31
+        },
+        {
+          "date": "2026-12-24",
+          "quantite_prevue": 39.4,
+          "chiffre_affaires_prevu": 3620.09,
+          "prix_reference": 91.88,
+          "lower_80": 24.4,
+          "upper_80": 55.06,
+          "lower_95": 11.88,
+          "upper_95": 67.32
+        },
+        {
+          "date": "2026-12-25",
+          "quantite_prevue": 49.25,
+          "chiffre_affaires_prevu": 4525.04,
+          "prix_reference": 91.88,
+          "lower_80": 34.18,
+          "upper_80": 64.98,
+          "lower_95": 21.6,
+          "upper_95": 77.3
+        },
+        {
+          "date": "2026-12-26",
+          "quantite_prevue": 51.32,
+          "chiffre_affaires_prevu": 4715.29,
+          "prix_reference": 91.88,
+          "lower_80": 36.19,
+          "upper_80": 67.13,
+          "lower_95": 23.55,
+          "upper_95": 79.49
+        },
+        {
+          "date": "2026-12-27",
+          "quantite_prevue": 52.57,
+          "chiffre_affaires_prevu": 4830.06,
+          "prix_reference": 91.88,
+          "lower_80": 37.37,
+          "upper_80": 68.44,
+          "lower_95": 24.68,
+          "upper_95": 80.86
+        },
+        {
+          "date": "2026-12-28",
+          "quantite_prevue": 37.77,
+          "chiffre_affaires_prevu": 3469.98,
+          "prix_reference": 91.88,
+          "lower_80": 22.51,
+          "upper_80": 53.71,
+          "lower_95": 9.76,
+          "upper_95": 66.18
+        },
+        {
+          "date": "2026-12-29",
+          "quantite_prevue": 40.09,
+          "chiffre_affaires_prevu": 3683.37,
+          "prix_reference": 91.88,
+          "lower_80": 24.77,
+          "upper_80": 56.09,
+          "lower_95": 11.97,
+          "upper_95": 68.61
+        },
+        {
+          "date": "2026-12-30",
+          "quantite_prevue": 42.73,
+          "chiffre_affaires_prevu": 3926.37,
+          "prix_reference": 91.88,
+          "lower_80": 27.35,
+          "upper_80": 58.8,
+          "lower_95": 14.51,
+          "upper_95": 71.36
+        }
+      ],
+      "central": [
+        {
+          "date": "2026-12-01",
+          "quantite_prevue": 46.38,
+          "chiffre_affaires_prevu": 4261.87,
+          "prix_reference": 91.88,
+          "lower_80": 36.85,
+          "upper_80": 56.35,
+          "lower_95": 28.88,
+          "upper_95": 64.14
+        },
+        {
+          "date": "2026-12-02",
+          "quantite_prevue": 46.49,
+          "chiffre_affaires_prevu": 4271.41,
+          "prix_reference": 91.88,
+          "lower_80": 35.76,
+          "upper_80": 57.69,
+          "lower_95": 26.8,
+          "upper_95": 66.46
+        },
+        {
+          "date": "2026-12-03",
+          "quantite_prevue": 47.29,
+          "chiffre_affaires_prevu": 4345.1,
+          "prix_reference": 91.88,
+          "lower_80": 35.86,
+          "upper_80": 59.22,
+          "lower_95": 26.32,
+          "upper_95": 68.56
+        },
+        {
+          "date": "2026-12-04",
+          "quantite_prevue": 54.24,
+          "chiffre_affaires_prevu": 4983.94,
+          "prix_reference": 91.88,
+          "lower_80": 42.32,
+          "upper_80": 66.69,
+          "lower_95": 32.37,
+          "upper_95": 76.43
+        },
+        {
+          "date": "2026-12-05",
+          "quantite_prevue": 54.72,
+          "chiffre_affaires_prevu": 5027.49,
+          "prix_reference": 91.88,
+          "lower_80": 42.41,
+          "upper_80": 67.57,
+          "lower_95": 32.14,
+          "upper_95": 77.62
+        },
+        {
+          "date": "2026-12-06",
+          "quantite_prevue": 52.67,
+          "chiffre_affaires_prevu": 4839.39,
+          "prix_reference": 91.88,
+          "lower_80": 40.05,
+          "upper_80": 65.85,
+          "lower_95": 29.52,
+          "upper_95": 76.16
+        },
+        {
+          "date": "2026-12-07",
+          "quantite_prevue": 37.66,
+          "chiffre_affaires_prevu": 3460.07,
+          "prix_reference": 91.88,
+          "lower_80": 24.78,
+          "upper_80": 51.11,
+          "lower_95": 14.02,
+          "upper_95": 61.64
+        },
+        {
+          "date": "2026-12-08",
+          "quantite_prevue": 41.1,
+          "chiffre_affaires_prevu": 3776.33,
+          "prix_reference": 91.88,
+          "lower_80": 27.99,
+          "upper_80": 54.79,
+          "lower_95": 17.04,
+          "upper_95": 65.51
+        },
+        {
+          "date": "2026-12-09",
+          "quantite_prevue": 42.71,
+          "chiffre_affaires_prevu": 3924.06,
+          "prix_reference": 91.88,
+          "lower_80": 29.4,
+          "upper_80": 56.61,
+          "lower_95": 18.28,
+          "upper_95": 67.49
+        },
+        {
+          "date": "2026-12-10",
+          "quantite_prevue": 44.51,
+          "chiffre_affaires_prevu": 4089.61,
+          "prix_reference": 91.88,
+          "lower_80": 31.02,
+          "upper_80": 58.6,
+          "lower_95": 19.75,
+          "upper_95": 69.63
+        },
+        {
+          "date": "2026-12-11",
+          "quantite_prevue": 52.45,
+          "chiffre_affaires_prevu": 4819.35,
+          "prix_reference": 91.88,
+          "lower_80": 38.8,
+          "upper_80": 66.72,
+          "lower_95": 27.39,
+          "upper_95": 77.88
+        },
+        {
+          "date": "2026-12-12",
+          "quantite_prevue": 55.46,
+          "chiffre_affaires_prevu": 5096.0,
+          "prix_reference": 91.88,
+          "lower_80": 41.66,
+          "upper_80": 69.88,
+          "lower_95": 30.13,
+          "upper_95": 81.17
+        },
+        {
+          "date": "2026-12-13",
+          "quantite_prevue": 52.11,
+          "chiffre_affaires_prevu": 4788.3,
+          "prix_reference": 91.88,
+          "lower_80": 38.17,
+          "upper_80": 66.68,
+          "lower_95": 26.53,
+          "upper_95": 78.07
+        },
+        {
+          "date": "2026-12-14",
+          "quantite_prevue": 38.25,
+          "chiffre_affaires_prevu": 3514.61,
+          "prix_reference": 91.88,
+          "lower_80": 24.18,
+          "upper_80": 52.95,
+          "lower_95": 12.43,
+          "upper_95": 64.45
+        },
+        {
+          "date": "2026-12-15",
+          "quantite_prevue": 41.08,
+          "chiffre_affaires_prevu": 3774.62,
+          "prix_reference": 91.88,
+          "lower_80": 26.89,
+          "upper_80": 55.9,
+          "lower_95": 15.04,
+          "upper_95": 67.5
+        },
+        {
+          "date": "2026-12-16",
+          "quantite_prevue": 43.27,
+          "chiffre_affaires_prevu": 3975.65,
+          "prix_reference": 91.88,
+          "lower_80": 28.97,
+          "upper_80": 58.21,
+          "lower_95": 17.03,
+          "upper_95": 69.89
+        },
+        {
+          "date": "2026-12-17",
+          "quantite_prevue": 43.26,
+          "chiffre_affaires_prevu": 3975.16,
+          "prix_reference": 91.88,
+          "lower_80": 28.86,
+          "upper_80": 58.31,
+          "lower_95": 16.83,
+          "upper_95": 70.08
+        },
+        {
+          "date": "2026-12-18",
+          "quantite_prevue": 51.76,
+          "chiffre_affaires_prevu": 4755.57,
+          "prix_reference": 91.88,
+          "lower_80": 37.26,
+          "upper_80": 66.9,
+          "lower_95": 25.14,
+          "upper_95": 78.76
+        },
+        {
+          "date": "2026-12-19",
+          "quantite_prevue": 56.53,
+          "chiffre_affaires_prevu": 5194.51,
+          "prix_reference": 91.88,
+          "lower_80": 41.94,
+          "upper_80": 71.78,
+          "lower_95": 29.75,
+          "upper_95": 83.71
+        },
+        {
+          "date": "2026-12-20",
+          "quantite_prevue": 52.1,
+          "chiffre_affaires_prevu": 4787.05,
+          "prix_reference": 91.88,
+          "lower_80": 37.42,
+          "upper_80": 67.44,
+          "lower_95": 25.15,
+          "upper_95": 79.44
+        },
+        {
+          "date": "2026-12-21",
+          "quantite_prevue": 38.19,
+          "chiffre_affaires_prevu": 3509.0,
+          "prix_reference": 91.88,
+          "lower_80": 23.42,
+          "upper_80": 53.61,
+          "lower_95": 11.09,
+          "upper_95": 65.68
+        },
+        {
+          "date": "2026-12-22",
+          "quantite_prevue": 40.88,
+          "chiffre_affaires_prevu": 3756.05,
+          "prix_reference": 91.88,
+          "lower_80": 26.03,
+          "upper_80": 56.39,
+          "lower_95": 13.63,
+          "upper_95": 68.52
+        },
+        {
+          "date": "2026-12-23",
+          "quantite_prevue": 42.81,
+          "chiffre_affaires_prevu": 3933.09,
+          "prix_reference": 91.88,
+          "lower_80": 27.88,
+          "upper_80": 58.39,
+          "lower_95": 15.42,
+          "upper_95": 70.59
+        },
+        {
+          "date": "2026-12-24",
+          "quantite_prevue": 43.78,
+          "chiffre_affaires_prevu": 4022.32,
+          "prix_reference": 91.88,
+          "lower_80": 28.78,
+          "upper_80": 59.44,
+          "lower_95": 16.26,
+          "upper_95": 71.7
+        },
+        {
+          "date": "2026-12-25",
+          "quantite_prevue": 54.72,
+          "chiffre_affaires_prevu": 5027.82,
+          "prix_reference": 91.88,
+          "lower_80": 39.65,
+          "upper_80": 70.46,
+          "lower_95": 27.07,
+          "upper_95": 82.77
+        },
+        {
+          "date": "2026-12-26",
+          "quantite_prevue": 57.02,
+          "chiffre_affaires_prevu": 5239.21,
+          "prix_reference": 91.88,
+          "lower_80": 41.89,
+          "upper_80": 72.83,
+          "lower_95": 29.25,
+          "upper_95": 85.2
+        },
+        {
+          "date": "2026-12-27",
+          "quantite_prevue": 58.41,
+          "chiffre_affaires_prevu": 5366.73,
+          "prix_reference": 91.88,
+          "lower_80": 43.21,
+          "upper_80": 74.28,
+          "lower_95": 30.52,
+          "upper_95": 86.7
+        },
+        {
+          "date": "2026-12-28",
+          "quantite_prevue": 41.96,
+          "chiffre_affaires_prevu": 3855.54,
+          "prix_reference": 91.88,
+          "lower_80": 26.7,
+          "upper_80": 57.9,
+          "lower_95": 13.96,
+          "upper_95": 70.37
+        },
+        {
+          "date": "2026-12-29",
+          "quantite_prevue": 44.54,
+          "chiffre_affaires_prevu": 4092.63,
+          "prix_reference": 91.88,
+          "lower_80": 29.22,
+          "upper_80": 60.54,
+          "lower_95": 16.43,
+          "upper_95": 73.07
+        },
+        {
+          "date": "2026-12-30",
+          "quantite_prevue": 47.48,
+          "chiffre_affaires_prevu": 4362.63,
+          "prix_reference": 91.88,
+          "lower_80": 32.1,
+          "upper_80": 63.54,
+          "lower_95": 19.26,
+          "upper_95": 76.11
+        }
+      ],
+      "optimiste": [
+        {
+          "date": "2026-12-01",
+          "quantite_prevue": 51.95,
+          "chiffre_affaires_prevu": 4773.29,
+          "prix_reference": 91.88,
+          "lower_80": 42.41,
+          "upper_80": 61.91,
+          "lower_95": 34.44,
+          "upper_95": 69.71
+        },
+        {
+          "date": "2026-12-02",
+          "quantite_prevue": 52.07,
+          "chiffre_affaires_prevu": 4783.98,
+          "prix_reference": 91.88,
+          "lower_80": 41.34,
+          "upper_80": 63.27,
+          "lower_95": 32.38,
+          "upper_95": 72.04
+        },
+        {
+          "date": "2026-12-03",
+          "quantite_prevue": 52.96,
+          "chiffre_affaires_prevu": 4866.51,
+          "prix_reference": 91.88,
+          "lower_80": 41.54,
+          "upper_80": 64.9,
+          "lower_95": 32.0,
+          "upper_95": 74.24
+        },
+        {
+          "date": "2026-12-04",
+          "quantite_prevue": 60.75,
+          "chiffre_affaires_prevu": 5582.01,
+          "prix_reference": 91.88,
+          "lower_80": 48.83,
+          "upper_80": 73.2,
+          "lower_95": 38.88,
+          "upper_95": 82.94
+        },
+        {
+          "date": "2026-12-05",
+          "quantite_prevue": 61.28,
+          "chiffre_affaires_prevu": 5630.79,
+          "prix_reference": 91.88,
+          "lower_80": 48.98,
+          "upper_80": 74.13,
+          "lower_95": 38.71,
+          "upper_95": 84.19
+        },
+        {
+          "date": "2026-12-06",
+          "quantite_prevue": 58.99,
+          "chiffre_affaires_prevu": 5420.12,
+          "prix_reference": 91.88,
+          "lower_80": 46.37,
+          "upper_80": 72.17,
+          "lower_95": 35.84,
+          "upper_95": 82.48
+        },
+        {
+          "date": "2026-12-07",
+          "quantite_prevue": 42.18,
+          "chiffre_affaires_prevu": 3875.28,
+          "prix_reference": 91.88,
+          "lower_80": 29.3,
+          "upper_80": 55.63,
+          "lower_95": 18.54,
+          "upper_95": 66.16
+        },
+        {
+          "date": "2026-12-08",
+          "quantite_prevue": 46.03,
+          "chiffre_affaires_prevu": 4229.49,
+          "prix_reference": 91.88,
+          "lower_80": 32.92,
+          "upper_80": 59.72,
+          "lower_95": 21.97,
+          "upper_95": 70.44
+        },
+        {
+          "date": "2026-12-09",
+          "quantite_prevue": 47.83,
+          "chiffre_affaires_prevu": 4394.95,
+          "prix_reference": 91.88,
+          "lower_80": 34.52,
+          "upper_80": 61.74,
+          "lower_95": 23.4,
+          "upper_95": 72.62
+        },
+        {
+          "date": "2026-12-10",
+          "quantite_prevue": 49.85,
+          "chiffre_affaires_prevu": 4580.37,
+          "prix_reference": 91.88,
+          "lower_80": 36.36,
+          "upper_80": 63.94,
+          "lower_95": 25.09,
+          "upper_95": 74.97
+        },
+        {
+          "date": "2026-12-11",
+          "quantite_prevue": 58.75,
+          "chiffre_affaires_prevu": 5397.67,
+          "prix_reference": 91.88,
+          "lower_80": 45.09,
+          "upper_80": 73.01,
+          "lower_95": 33.68,
+          "upper_95": 84.17
+        },
+        {
+          "date": "2026-12-12",
+          "quantite_prevue": 62.12,
+          "chiffre_affaires_prevu": 5707.53,
+          "prix_reference": 91.88,
+          "lower_80": 48.31,
+          "upper_80": 76.54,
+          "lower_95": 36.78,
+          "upper_95": 87.82
+        },
+        {
+          "date": "2026-12-13",
+          "quantite_prevue": 58.37,
+          "chiffre_affaires_prevu": 5362.89,
+          "prix_reference": 91.88,
+          "lower_80": 44.42,
+          "upper_80": 72.93,
+          "lower_95": 32.78,
+          "upper_95": 84.33
+        },
+        {
+          "date": "2026-12-14",
+          "quantite_prevue": 42.84,
+          "chiffre_affaires_prevu": 3936.36,
+          "prix_reference": 91.88,
+          "lower_80": 28.77,
+          "upper_80": 57.54,
+          "lower_95": 17.02,
+          "upper_95": 69.04
+        },
+        {
+          "date": "2026-12-15",
+          "quantite_prevue": 46.01,
+          "chiffre_affaires_prevu": 4227.57,
+          "prix_reference": 91.88,
+          "lower_80": 31.82,
+          "upper_80": 60.83,
+          "lower_95": 19.97,
+          "upper_95": 72.43
+        },
+        {
+          "date": "2026-12-16",
+          "quantite_prevue": 48.46,
+          "chiffre_affaires_prevu": 4452.73,
+          "prix_reference": 91.88,
+          "lower_80": 34.16,
+          "upper_80": 63.4,
+          "lower_95": 22.22,
+          "upper_95": 75.08
+        },
+        {
+          "date": "2026-12-17",
+          "quantite_prevue": 48.46,
+          "chiffre_affaires_prevu": 4452.18,
+          "prix_reference": 91.88,
+          "lower_80": 34.05,
+          "upper_80": 63.5,
+          "lower_95": 22.02,
+          "upper_95": 75.27
+        },
+        {
+          "date": "2026-12-18",
+          "quantite_prevue": 57.97,
+          "chiffre_affaires_prevu": 5326.23,
+          "prix_reference": 91.88,
+          "lower_80": 43.47,
+          "upper_80": 73.12,
+          "lower_95": 31.36,
+          "upper_95": 84.97
+        },
+        {
+          "date": "2026-12-19",
+          "quantite_prevue": 63.32,
+          "chiffre_affaires_prevu": 5817.85,
+          "prix_reference": 91.88,
+          "lower_80": 48.72,
+          "upper_80": 78.56,
+          "lower_95": 36.54,
+          "upper_95": 90.49
+        },
+        {
+          "date": "2026-12-20",
+          "quantite_prevue": 58.35,
+          "chiffre_affaires_prevu": 5361.5,
+          "prix_reference": 91.88,
+          "lower_80": 43.67,
+          "upper_80": 73.69,
+          "lower_95": 31.41,
+          "upper_95": 85.69
+        },
+        {
+          "date": "2026-12-21",
+          "quantite_prevue": 42.77,
+          "chiffre_affaires_prevu": 3930.08,
+          "prix_reference": 91.88,
+          "lower_80": 28.01,
+          "upper_80": 58.2,
+          "lower_95": 15.67,
+          "upper_95": 70.26
+        },
+        {
+          "date": "2026-12-22",
+          "quantite_prevue": 45.78,
+          "chiffre_affaires_prevu": 4206.78,
+          "prix_reference": 91.88,
+          "lower_80": 30.94,
+          "upper_80": 61.29,
+          "lower_95": 18.54,
+          "upper_95": 73.43
+        },
+        {
+          "date": "2026-12-23",
+          "quantite_prevue": 47.94,
+          "chiffre_affaires_prevu": 4405.06,
+          "prix_reference": 91.88,
+          "lower_80": 33.02,
+          "upper_80": 63.53,
+          "lower_95": 20.56,
+          "upper_95": 75.73
+        },
+        {
+          "date": "2026-12-24",
+          "quantite_prevue": 49.03,
+          "chiffre_affaires_prevu": 4505.0,
+          "prix_reference": 91.88,
+          "lower_80": 34.03,
+          "upper_80": 64.69,
+          "lower_95": 21.51,
+          "upper_95": 76.95
+        },
+        {
+          "date": "2026-12-25",
+          "quantite_prevue": 61.29,
+          "chiffre_affaires_prevu": 5631.16,
+          "prix_reference": 91.88,
+          "lower_80": 46.22,
+          "upper_80": 77.02,
+          "lower_95": 33.64,
+          "upper_95": 89.34
+        },
+        {
+          "date": "2026-12-26",
+          "quantite_prevue": 63.86,
+          "chiffre_affaires_prevu": 5867.92,
+          "prix_reference": 91.88,
+          "lower_80": 48.73,
+          "upper_80": 79.67,
+          "lower_95": 36.09,
+          "upper_95": 92.04
+        },
+        {
+          "date": "2026-12-27",
+          "quantite_prevue": 65.42,
+          "chiffre_affaires_prevu": 6010.74,
+          "prix_reference": 91.88,
+          "lower_80": 50.22,
+          "upper_80": 81.29,
+          "lower_95": 37.53,
+          "upper_95": 93.71
+        },
+        {
+          "date": "2026-12-28",
+          "quantite_prevue": 47.0,
+          "chiffre_affaires_prevu": 4318.2,
+          "prix_reference": 91.88,
+          "lower_80": 31.74,
+          "upper_80": 62.94,
+          "lower_95": 18.99,
+          "upper_95": 75.41
+        },
+        {
+          "date": "2026-12-29",
+          "quantite_prevue": 49.89,
+          "chiffre_affaires_prevu": 4583.74,
+          "prix_reference": 91.88,
+          "lower_80": 34.57,
+          "upper_80": 65.89,
+          "lower_95": 21.77,
+          "upper_95": 78.41
+        },
+        {
+          "date": "2026-12-30",
+          "quantite_prevue": 53.18,
+          "chiffre_affaires_prevu": 4886.15,
+          "prix_reference": 91.88,
+          "lower_80": 37.8,
+          "upper_80": 69.24,
+          "lower_95": 24.96,
+          "upper_95": 81.81
+        }
+      ]
+    }
+  },
+  "stock_alerts": {
+    "horizon_jours": 30,
+    "facteur_securite": 1.2,
+    "modele_utilise": "hist_gb",
+    "summary": {
+      "critique": 6,
+      "attention": 5,
+      "ok": 7
+    },
+    "alerts": [
+      {
+        "product_code": "PRD-003",
+        "product_name": "Pack eau minerale 6x1.5L",
+        "category": "Boissons",
+        "store_name": "Magasin-Centre",
+        "stock_actuel": 278,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 2455.4,
+        "demande_moy_jour": 81.8,
+        "couverture_jours": 3.4,
+        "date_rupture_estimee": "2026-12-04",
+        "commande_recommandee": 2668,
+        "niveau_risque": "critique"
+      },
+      {
+        "product_code": "PRD-001",
+        "product_name": "Huile d'olive bio 1L",
+        "category": "Alimentation",
+        "store_name": "Magasin-Centre",
+        "stock_actuel": 194,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1423.8,
+        "demande_moy_jour": 47.5,
+        "couverture_jours": 4.1,
+        "date_rupture_estimee": "2026-12-04",
+        "commande_recommandee": 1515,
+        "niveau_risque": "critique"
+      },
+      {
+        "product_code": "PRD-004",
+        "product_name": "Jus d'orange presse 1L",
+        "category": "Boissons",
+        "store_name": "Magasin-Centre",
+        "stock_actuel": 301,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1756.9,
+        "demande_moy_jour": 58.6,
+        "couverture_jours": 5.1,
+        "date_rupture_estimee": "2026-12-05",
+        "commande_recommandee": 1807,
+        "niveau_risque": "critique"
+      },
+      {
+        "product_code": "PRD-006",
+        "product_name": "Gel douche agrumes 500ml",
+        "category": "Hygiene",
+        "store_name": "Magasin-Centre",
+        "stock_actuel": 275,
+        "delai_reappro_jours": 7,
+        "demande_prevue_horizon": 1369.1,
+        "demande_moy_jour": 45.6,
+        "couverture_jours": 6.0,
+        "date_rupture_estimee": "2026-12-06",
+        "commande_recommandee": 1368,
+        "niveau_risque": "critique"
+      },
+      {
+        "product_code": "PRD-001",
+        "product_name": "Huile d'olive bio 1L",
+        "category": "Alimentation",
+        "store_name": "Magasin-Nord",
+        "stock_actuel": 246,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1118.0,
+        "demande_moy_jour": 37.3,
+        "couverture_jours": 6.6,
+        "date_rupture_estimee": "2026-12-07",
+        "commande_recommandee": 1096,
+        "niveau_risque": "critique"
+      },
+      {
+        "product_code": "PRD-005",
+        "product_name": "Lessive liquide 3L",
+        "category": "Entretien",
+        "store_name": "Magasin-Centre",
+        "stock_actuel": 220,
+        "delai_reappro_jours": 7,
+        "demande_prevue_horizon": 838.3,
+        "demande_moy_jour": 27.9,
+        "couverture_jours": 7.9,
+        "date_rupture_estimee": "2026-12-08",
+        "commande_recommandee": 786,
+        "niveau_risque": "critique"
+      },
+      {
+        "product_code": "PRD-001",
+        "product_name": "Huile d'olive bio 1L",
+        "category": "Alimentation",
+        "store_name": "Magasin-Sud",
+        "stock_actuel": 277,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 942.6,
+        "demande_moy_jour": 31.4,
+        "couverture_jours": 8.8,
+        "date_rupture_estimee": "2026-12-09",
+        "commande_recommandee": 854,
+        "niveau_risque": "attention"
+      },
+      {
+        "product_code": "PRD-002",
+        "product_name": "Cafe arabica moulu 250g",
+        "category": "Alimentation",
+        "store_name": "Magasin-Centre",
+        "stock_actuel": 865,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 2174.2,
+        "demande_moy_jour": 72.5,
+        "couverture_jours": 11.9,
+        "date_rupture_estimee": "2026-12-12",
+        "commande_recommandee": 1744,
+        "niveau_risque": "attention"
+      },
+      {
+        "product_code": "PRD-003",
+        "product_name": "Pack eau minerale 6x1.5L",
+        "category": "Boissons",
+        "store_name": "Magasin-Nord",
+        "stock_actuel": 916,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 2239.3,
+        "demande_moy_jour": 74.6,
+        "couverture_jours": 12.3,
+        "date_rupture_estimee": "2026-12-12",
+        "commande_recommandee": 1771,
+        "niveau_risque": "attention"
+      },
+      {
+        "product_code": "PRD-006",
+        "product_name": "Gel douche agrumes 500ml",
+        "category": "Hygiene",
+        "store_name": "Magasin-Nord",
+        "stock_actuel": 516,
+        "delai_reappro_jours": 7,
+        "demande_prevue_horizon": 1091.1,
+        "demande_moy_jour": 36.4,
+        "couverture_jours": 14.2,
+        "date_rupture_estimee": "2026-12-15",
+        "commande_recommandee": 793,
+        "niveau_risque": "attention"
+      },
+      {
+        "product_code": "PRD-004",
+        "product_name": "Jus d'orange presse 1L",
+        "category": "Boissons",
+        "store_name": "Magasin-Nord",
+        "stock_actuel": 763,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1551.4,
+        "demande_moy_jour": 51.7,
+        "couverture_jours": 14.8,
+        "date_rupture_estimee": "2026-12-15",
+        "commande_recommandee": 1099,
+        "niveau_risque": "attention"
+      },
+      {
+        "product_code": "PRD-005",
+        "product_name": "Lessive liquide 3L",
+        "category": "Entretien",
+        "store_name": "Magasin-Nord",
+        "stock_actuel": 461,
+        "delai_reappro_jours": 7,
+        "demande_prevue_horizon": 757.3,
+        "demande_moy_jour": 25.2,
+        "couverture_jours": 18.3,
+        "date_rupture_estimee": "2026-12-19",
+        "commande_recommandee": 448,
+        "niveau_risque": "ok"
+      },
+      {
+        "product_code": "PRD-002",
+        "product_name": "Cafe arabica moulu 250g",
+        "category": "Alimentation",
+        "store_name": "Magasin-Nord",
+        "stock_actuel": 1342,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1850.9,
+        "demande_moy_jour": 61.7,
+        "couverture_jours": 21.8,
+        "date_rupture_estimee": "2026-12-22",
+        "commande_recommandee": 879,
+        "niveau_risque": "ok"
+      },
+      {
+        "product_code": "PRD-002",
+        "product_name": "Cafe arabica moulu 250g",
+        "category": "Alimentation",
+        "store_name": "Magasin-Sud",
+        "stock_actuel": 1221,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1360.1,
+        "demande_moy_jour": 45.3,
+        "couverture_jours": 26.9,
+        "date_rupture_estimee": "2026-12-27",
+        "commande_recommandee": 411,
+        "niveau_risque": "ok"
+      },
+      {
+        "product_code": "PRD-006",
+        "product_name": "Gel douche agrumes 500ml",
+        "category": "Hygiene",
+        "store_name": "Magasin-Sud",
+        "stock_actuel": 711,
+        "delai_reappro_jours": 7,
+        "demande_prevue_horizon": 791.6,
+        "demande_moy_jour": 26.4,
+        "couverture_jours": 26.9,
+        "date_rupture_estimee": "2026-12-27",
+        "commande_recommandee": 239,
+        "niveau_risque": "ok"
+      },
+      {
+        "product_code": "PRD-003",
+        "product_name": "Pack eau minerale 6x1.5L",
+        "category": "Boissons",
+        "store_name": "Magasin-Sud",
+        "stock_actuel": 1633,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1733.5,
+        "demande_moy_jour": 57.8,
+        "couverture_jours": 28.3,
+        "date_rupture_estimee": "2026-12-29",
+        "commande_recommandee": 447,
+        "niveau_risque": "ok"
+      },
+      {
+        "product_code": "PRD-005",
+        "product_name": "Lessive liquide 3L",
+        "category": "Entretien",
+        "store_name": "Magasin-Sud",
+        "stock_actuel": 577,
+        "delai_reappro_jours": 7,
+        "demande_prevue_horizon": 511.5,
+        "demande_moy_jour": 17.0,
+        "couverture_jours": 33.8,
+        "date_rupture_estimee": null,
+        "commande_recommandee": 37,
+        "niveau_risque": "ok"
+      },
+      {
+        "product_code": "PRD-004",
+        "product_name": "Jus d'orange presse 1L",
+        "category": "Boissons",
+        "store_name": "Magasin-Sud",
+        "stock_actuel": 1265,
+        "delai_reappro_jours": 5,
+        "demande_prevue_horizon": 1079.2,
+        "demande_moy_jour": 36.0,
+        "couverture_jours": 35.2,
+        "date_rupture_estimee": null,
+        "commande_recommandee": 30,
+        "niveau_risque": "ok"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "GET /api/v1/health": {
+    "runs": 30,
+    "min_ms": 12.73,
+    "mean_ms": 15.43,
+    "median_ms": 15.5,
+    "p95_ms": 17.33,
+    "max_ms": 17.74
+  },
+  "GET /api/v1/produits": {
+    "runs": 30,
+    "min_ms": 23.51,
+    "mean_ms": 30.89,
+    "median_ms": 27.89,
+    "p95_ms": 34.26,
+    "max_ms": 114.48
+  },
+  "GET /api/v1/rapports/ventes": {
+    "runs": 20,
+    "min_ms": 196.17,
+    "mean_ms": 298.08,
+    "median_ms": 275.16,
+    "p95_ms": 443.54,
+    "max_ms": 457.36
+  },
+  "GET /api/v1/modeles/evaluation": {
+    "runs": 25,
+    "min_ms": 16.43,
+    "mean_ms": 19.96,
+    "median_ms": 20.83,
+    "p95_ms": 21.69,
+    "max_ms": 21.71
+  },
+  "POST /api/v1/previsions (30j)": {
+    "runs": 15,
+    "min_ms": 283.47,
+    "mean_ms": 307.76,
+    "median_ms": 303.68,
+    "p95_ms": 330.31,
+    "max_ms": 358.92
+  },
+  "POST /api/v1/previsions/scenarios (7/14/30j)": {
+    "runs": 10,
+    "min_ms": 767.58,
+    "mean_ms": 834.68,
+    "median_ms": 845.44,
+    "p95_ms": 896.1,
+    "max_ms": 912.98
+  },
+  "POST /api/v1/alertes/rupture (18 couples)": {
+    "runs": 8,
+    "min_ms": 4575.57,
+    "mean_ms": 4767.27,
+    "median_ms": 4782.95,
+    "p95_ms": 4907.44,
+    "max_ms": 4909.12
+  }
+}
